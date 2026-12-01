@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "strikerclient",
+  "version": "${version}",
+  "name": "Striker PvP Client",
+  "description": "A lightweight client-side PvP utility menu with media controls and toggleable modules.",
+  "authors": ["Striker Team"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["gg.striker.client.StrikerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
